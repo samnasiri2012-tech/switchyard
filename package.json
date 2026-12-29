@@ -1,0 +1,31 @@
+{
+  "name": "switchyard",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "build": "node build.mjs",
+    "bake": "node art/bake.mjs all 88 2 && node art/bake.mjs all 54 2 --vertical && node art/vehicles.mjs && node art/vehicles.mjs --vertical && node build.mjs --compress",
+    "test": "node --test tests/dispatch.test.mjs",
+    "check": "node build.mjs && node tests/browser.mjs",
+    "screenshots": "node tests/look.mjs",
+    "format": "prettier --write src/*.mjs src/style.css art/*.mjs tests/*.mjs build.mjs preview.mjs"
+  },
+  "prettier": {
+    "singleQuote": true,
+    "semi": false,
+    "printWidth": 100
+  },
+  "dependencies": {
+    "@fontsource/dm-sans": "^6.0.0",
+    "@fontsource/fredoka": "^6.0.0",
+    "esbuild": "^0.28.2",
+    "playwright-core": "^1.66.1",
+    "three": "^0.188.0"
+  },
+  "devDependencies": {
+    "prettier": "^3.10.3"
+  }
+}

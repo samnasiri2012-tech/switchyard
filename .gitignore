@@ -1,0 +1,8 @@
+node_modules/
+.pnpm-store/
+build/*.png
+dist/Switchyard-preview.png
+*.log
+.DS_Store
+Thumbs.db
+.env*
